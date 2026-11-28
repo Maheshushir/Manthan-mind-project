@@ -1,0 +1,6 @@
+{
+  "name": "Manthan Minds",
+  "description": "Manthan Minds — Think. Learn. Grow. An intellectual education experience designed to develop how young minds think, understand, and grow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
